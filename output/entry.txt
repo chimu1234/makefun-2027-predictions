@@ -1,0 +1,1 @@
+By December 2027, an AI agent will execute a $1B on-chain treasury rebalance end to end, and no human will sign any of its transactions.
